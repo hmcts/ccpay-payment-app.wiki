@@ -10,3 +10,14 @@ API documentation can be found here:
 * https://hmcts.github.io/reform-api-docs/swagger.html?url=https://hmcts.github.io/reform-api-docs/specs/ccpay-payment-app.payment2.json
 * https://hmcts.github.io/reform-api-docs/swagger.html?url=https://hmcts.github.io/reform-api-docs/specs/ccpay-payment-app.payment-external-api.json
 * https://hmcts.github.io/reform-api-docs/swagger.html?url=https://hmcts.github.io/reform-api-docs/specs/ccpay-payment-app.reference-data.json
+
+# Developers
+* [Jalal Ul Deen](https://github.com/jaleen)
+* [Mateusz Swirski](https://github.com/CrazyFunker)
+* [Tarun Palisetty](https://github.com/tarun-palisetty)
+# SAs
+* Salman Dhunna
+# Suppliers
+* Liberata
+* PCI PAL
+* Excela
