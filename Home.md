@@ -22,40 +22,40 @@ API documentation can be found here:
 * PCI PAL
 * Excela
 
-# api spec
+# Api spec
 TODO
-# connectivity/integration
+# Connectivity/integration
 TODO
-# guidelines
+# Guidelines
 TODO
-# support
+# Support
 TODO
-# example scenarios
+# Example scenarios
 TODO
-# dev env build
+# Dev env build
 TODO
 
-# docker image
+# Docker image
 TODO
-# date load
+# Date load
 TODO
-# errors
+# Errors
 TODO
-# config
+# Config
 TODO
-# environment
+# Environment
 TODO
-# support (logs)
+# Support (logs)
 TODO
-# test data
+# Test data
 TODO
-# component diagram
+# Component diagram
 TODO
-# status lifecycle
+# Status lifecycle
 TODO
 # Channel/provider
 TODO
-# call back status check
+# Call back status check
 TODO
-# infrastructure
+# Infrastructure
 TODO
