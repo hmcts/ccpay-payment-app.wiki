@@ -21,3 +21,41 @@ API documentation can be found here:
 * Liberata
 * PCI PAL
 * Excela
+
+# api spec
+TODO
+# connectivity/integration
+TODO
+# guidelines
+TODO
+# support
+TODO
+# example scenarios
+TODO
+# dev env build
+TODO
+
+# docker image
+TODO
+# date load
+TODO
+# errors
+TODO
+# config
+TODO
+# environment
+TODO
+# support (logs)
+TODO
+# test data
+TODO
+# component diagram
+TODO
+# status lifecycle
+TODO
+# Channel/provider
+TODO
+# call back status check
+TODO
+# infrastructure
+TODO
