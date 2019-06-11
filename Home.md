@@ -2,7 +2,11 @@ Welcome to the ccpay-payment-app wiki!
 
 # Capabilities
 
-1. make a card payment / make a pba payment
-2. make a payment by phone/bulk scanning
-3. retrieve payments
+1. Make a card payment / make a pba payment
+2. Make a payment by phone/bulk scanning
+3. Retrieve payments
 
+API documentation can be found here:
+* https://hmcts.github.io/reform-api-docs/swagger.html?url=https://hmcts.github.io/reform-api-docs/specs/ccpay-payment-app.payment2.json
+* https://hmcts.github.io/reform-api-docs/swagger.html?url=https://hmcts.github.io/reform-api-docs/specs/ccpay-payment-app.payment-external-api.json
+* https://hmcts.github.io/reform-api-docs/swagger.html?url=https://hmcts.github.io/reform-api-docs/specs/ccpay-payment-app.reference-data.json
