@@ -1,0 +1,1 @@
+Please see: https://tools.hmcts.net/confluence/display/RP/Service+set+up+process+for+Gov.uk+Pay+before+go-live
