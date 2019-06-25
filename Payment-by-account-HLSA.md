@@ -1,0 +1,1 @@
+Please see: https://tools.hmcts.net/confluence/display/RP/HLSA+-+Payment+On+Account
